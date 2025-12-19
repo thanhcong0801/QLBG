@@ -1,0 +1,131 @@
+
+:root {
+    --primary-color: #d32f2f;       /* Màu chủ đạo (Đỏ) */
+    --primary-hover: #b71c1c;       /* Màu khi di chuột */
+    --text-color: #333;             /* Màu chữ chính */
+    --bg-color: #f4f7f6;            /* Màu nền web (xám nhạt sang trọng) */
+    --card-bg: #ffffff;             /* Màu nền thẻ/khung */
+    --shadow: 0 5px 15px rgba(0,0,0,0.08); /* Đổ bóng mượt */
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+a { text-decoration: none; color: inherit; transition: 0.3s; }
+
+/* --- 2. BUTTONS (NÚT BẤM) --- */
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    font-weight: 500;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.btn-primary {
+    background: var(--primary-color);
+    color: white;
+    box-shadow: 0 4px 6px rgba(211, 47, 47, 0.3);
+}
+
+.btn-primary:hover {
+    background: var(--primary-hover);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(211, 47, 47, 0.4);
+}
+
+.btn-outline {
+    border: 1px solid var(--text-color);
+    background: transparent;
+    color: var(--text-color);
+}
+.btn-outline:hover {
+    background: var(--text-color);
+    color: white;
+}
+
+/* --- 3. FORMS (KHUNG NHẬP LIỆU) --- */
+input[type="text"], input[type="email"], input[type="password"], input[type="number"], textarea, select {
+    width: 100%;
+    padding: 12px 15px;
+    margin: 8px 0 20px 0;
+    display: inline-block;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    transition: 0.3s;
+    background: #fdfdfd;
+}
+
+input:focus, textarea:focus {
+    border-color: var(--primary-color);
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(211, 47, 47, 0.1); /* Hiệu ứng focus đẹp */
+    background: white;
+}
+
+/* --- 4. CARDS (THẺ SẢN PHẨM / KHUNG LOGIN) --- */
+.card, .login-box, .product-detail-container, .cart-container {
+    background: var(--card-bg);
+    padding: 30px;
+    border-radius: 16px; /* Bo góc tròn trịa */
+    box-shadow: var(--shadow);
+    border: 1px solid rgba(0,0,0,0.02);
+}
+
+/* --- 5. TABLES (BẢNG GIỎ HÀNG / ĐƠN HÀNG) --- */
+table {
+    width: 100%;
+    border-collapse: separate; 
+    border-spacing: 0;
+    margin-top: 15px;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden; /* Để bo góc bảng hoạt động */
+    box-shadow: var(--shadow);
+}
+
+th, td {
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+}
+
+th {
+    background-color: #f8f9fa;
+    color: #555;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 13px;
+}
+
+tr:last-child td { border-bottom: none; }
+tr:hover { background-color: #fafafa; }
+
+/* --- 6. UTILITIES (TIỆN ÍCH KHÁC) --- */
+.text-center { text-align: center; }
+.text-right { text-align: right; }
+.text-danger { color: var(--primary-color); font-weight: bold; }
+.mt-20 { margin-top: 20px; }
+
+/* Badge số lượng trên icon giỏ hàng */
+.cart-count {
+    background-color: #ffcc00 !important; /* Màu vàng nổi bật hơn trên nền đỏ */
+    color: #333 !important;
+}
